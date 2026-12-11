@@ -2552,6 +2552,14 @@
     {
       "fingerprint": "dc88664f39389ef769e0051b53e912bcbda128dba04841e8361cf5871bfc85f2",
       "deliveredAt": "2026-12-10T10:22:11.944Z"
+    },
+    {
+      "fingerprint": "ddc56720e1baa33c6f01bcd97ed43589948e081a459f5970beb643bd23aa9c91",
+      "deliveredAt": "2026-12-11T11:33:20.468Z"
+    },
+    {
+      "fingerprint": "846dd9e7b4b6c9f2816895cb686323009cf8a10157464a64de0b2e48637a28e9",
+      "deliveredAt": "2026-12-11T11:33:20.468Z"
     }
   ]
 }
